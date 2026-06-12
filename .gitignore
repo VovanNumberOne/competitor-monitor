@@ -1,0 +1,31 @@
+# Секреты
+.env
+*.env
+
+# Виртуальные окружения
+.venv/
+venv/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# IDE
+.vscode/
+.idea/
+
+# История
+history.json
+
+# Сборка
+dist/
+build/
+*.spec
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
